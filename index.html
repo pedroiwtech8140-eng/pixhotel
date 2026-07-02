@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Pagamento via Pix</title>
+<style>
+body{
+    font-family:Arial,sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#f5f5f5;
+}
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+button{
+    padding:15px 30px;
+    font-size:18px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h2>Pagamento via Pix</h2>
+    <button onclick="copiarPix()">📋 Copiar Código Pix</button>
+    <p id="msg"></p>
+</div>
+
+<script>
+function copiarPix(){
+    navigator.clipboard.writeText(`00020126540014br.gov.bcb.pix0132hotelaldeias3santander@gmail.com5204000053039865802BR5922HOTEL ALDEIAS III LTDA6008BRASILIA62240520SAN2026070219414228363042E66`);
+    document.getElementById("msg").innerHTML="✅ Código Pix copiado!";
+}
+</script>
+
+</body>
+</html>
